@@ -1,4 +1,4 @@
-<img alt="logo" height="128" width="128" src="pack.png"/>
+<img alt="logo" height="128" width="128" src="https://github.com/Gymesium/ExtendedAE-Backport-for-Fabric/blob/main/src/pack.png"/>
 
 # ExtendedAE材质移植-fabric 1.20.1
 
