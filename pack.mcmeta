@@ -1,6 +1,6 @@
 {
     "pack":{
-        "description":"\u00A76ExtendedAE高版本材质移植\u00A7r\n\u00A7bby \u00A7lGymesium",
+        "description":"\u00A76ExtendedAE backport\u00A7r\n\u00A7bbackported by \u00A7lGymesium",
         "pack_format":15,
         "supported_formats":15
     }
